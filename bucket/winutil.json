@@ -1,11 +1,11 @@
 {
-    "version": "26.11.13",
+    "version": "26.12.13",
     "description": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
     "homepage": "https://github.com/ChrisTitusTech/winutil/",
     "license": "MIT license",
     "notes": "Run 'winutil' in PowerShell to launch the script.",
-    "url": "https://github.com/ChrisTitusTech/winutil/releases/download/26.11.13/winutil.ps1",
-    "hash": "e9d05a59d564b4fbb61fcfa1a594504a0f81e8d27c787119e72a99b57ddbe66d",
+    "url": "https://github.com/ChrisTitusTech/winutil/releases/download/26.12.13/winutil.ps1",
+    "hash": "3c79bce5c8ab8ee69594ca407173b8b402bba5f732ea354b11407a3fbde7e538",
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/ChrisTitusTech/winutil/releases/download/$version/winutil.ps1"
